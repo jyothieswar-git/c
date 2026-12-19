@@ -1,11 +1,11 @@
 #include<stdio.h>
 int main(){
-    int a =1;
+    int a =5;
     int b =2;
-    int sum;
+    int sub;
     printf("enter a value :%d\n",a);
     printf("enter b value :%d\n",b);
-    sum = a+b;
-    printf("sum is :%d",sum);
+    sub = a-b;
+    printf("sub is :%d",sub);
     return 0;
 }
